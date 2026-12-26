@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nos casamos</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#f2f5f1;--tinta:#1e3b33;--vino:#8c3450;--salvia:#cfdccf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:1.05rem/1.65 Karla,system-ui,sans-serif;text-align:center}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 1rem}
+header{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:2rem;background:var(--tinta);color:var(--fondo)}
+h1{font-size:clamp(3rem,13vw,7rem)}
+header p{font-size:1.25rem;margin:.25rem 0 1.5rem}
+section{max-width:36rem;margin:0 auto;padding:4rem 1.5rem}
+h2{font-size:2.2rem;color:var(--vino)}
+h3{font-size:1.4rem;margin-bottom:.25rem}
+.dia{list-style:none;margin:2rem 0 0;padding:0;text-align:left}
+.dia li{display:grid;grid-template-columns:5rem 1fr;gap:1rem;padding:1.5rem 0;border-top:1px solid var(--salvia)}
+.hora{font:1.5rem Marcellus,Georgia,serif;color:var(--vino)}
+.dia p{margin:0}
+a{color:var(--vino)}
+.boton{display:inline-block;background:var(--vino);color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.8rem;border-radius:999px}
+header .boton{background:var(--fondo);color:var(--tinta)}
+a:focus-visible{outline:3px solid #d59aaa;outline-offset:3px}
+footer{padding:2rem;background:var(--salvia)}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Nombre y Nombre</h1>
+  <p>Nos casamos el [día] de [mes] de 2027</p>
+  <a class="boton" href="#confirmar">Confirmar asistencia</a>
+</header>
+
+<main>
+<section>
+  <h2>El día de la boda</h2>
+  <ul class="dia">
+    <li><span class="hora">12:00</span><div><h3>Ceremonia</h3><p>[Nombre del lugar y dirección]</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Barcelona">Cómo llegar a la ceremonia</a></div></li>
+    <li><span class="hora">14:00</span><div><h3>Comida</h3><p>[Nombre del lugar y dirección]</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Barcelona">Cómo llegar a la comida</a></div></li>
+    <li><span class="hora">18:00</span><div><h3>Fiesta</h3><p>[Barra libre, música y lo que queráis contar]</p></div></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Información útil</h2>
+  <h3>Cómo vestir</h3>
+  <p>[Código de vestimenta]</p>
+  <h3>Transporte y alojamiento</h3>
+  <p>[Autobús, aparcamiento y hoteles cercanos]</p>
+</section>
+
+<section id="confirmar">
+  <h2>¿Vendrás?</h2>
+  <p>Confírmanoslo antes del [fecha límite] y cuéntanos si tienes alguna alergia.</p>
+  <!-- Sustituye el # por el enlace de tu formulario de Google -->
+  <a class="boton" href="#">Rellenar el formulario</a>
+</section>
+</main>
+
+<footer>Tenemos muchas ganas de celebrarlo contigo.</footer>
+</body>
+</html>
